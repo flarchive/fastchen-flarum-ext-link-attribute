@@ -1,0 +1,39 @@
+{
+    "name": "fastchen/flarum-link-attribute",
+    "description": "Link attribute extension for Flarum 1.x and 2.x",
+    "keywords": [
+        "flarum"
+    ],
+    "type": "flarum-extension",
+    "license": "MIT",
+    "require": {
+        "flarum/core": "^1.0 || ^2.0"
+    },
+    "support": {
+        "issues": "https://github.com/fastchen/issues",
+        "source": "https://github.com/FastChen/flarum-ext-link-attribute"
+    },
+    "authors": [
+        {
+            "name": "FastChen",
+            "email": "fastchen@nullcraft.org"
+        }
+    ],
+    "homepage": "https://nullcraft.org/",
+    "funding": [
+        {
+            "type": "website",
+            "url": "https://docs.nullcraft.org/donate"
+        }
+    ],
+    "extra": {
+        "flarum-extension": {
+            "title": "Link Attribute",
+            "icon": {
+                "name": "fas fa-external-link-alt",
+                "backgroundColor": "#2BC2A6",
+                "color": "#fff"
+            }
+        }
+    }
+}
